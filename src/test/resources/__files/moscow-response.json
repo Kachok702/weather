@@ -1,0 +1,51 @@
+{
+  "location": {
+    "name": "Moscow",
+    "region": "Moscow City",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lon": 37.6156,
+    "tz_id": "Europe/Moscow",
+    "localtime_epoch": 1768760618,
+    "localtime": "2026-01-18 21:23"
+  },
+  "current": {
+    "last_updated_epoch": 1768760100,
+    "last_updated": "2026-01-18 21:15",
+    "temp_c": -10.0,
+    "temp_f": 14.0,
+    "is_day": 0,
+    "condition": {
+      "text": "Пасмурно",
+      "icon": "//cdn.weatherapi.com/weather/64x64/night/122.png",
+      "code": 1009
+    },
+    "wind_mph": 7.6,
+    "wind_kph": 12.2,
+    "wind_degree": 280,
+    "wind_dir": "W",
+    "pressure_mb": 1037.0,
+    "pressure_in": 30.62,
+    "precip_mm": 0.0,
+    "precip_in": 0.0,
+    "humidity": 85,
+    "cloud": 0,
+    "feelslike_c": -16.0,
+    "feelslike_f": 3.2,
+    "windchill_c": -14.8,
+    "windchill_f": 5.3,
+    "heatindex_c": -9.1,
+    "heatindex_f": 15.7,
+    "dewpoint_c": -10.7,
+    "dewpoint_f": 12.8,
+    "vis_km": 10.0,
+    "vis_miles": 6.0,
+    "uv": 0.0,
+    "gust_mph": 14.1,
+    "gust_kph": 22.7,
+    "short_rad": 0,
+    "diff_rad": 0,
+    "dni": 0,
+    "gti": 0
+  }
+}

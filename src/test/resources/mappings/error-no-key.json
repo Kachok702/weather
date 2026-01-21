@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/v1/current.json",
+    "queryParameters": {
+      "q": {
+        "equalTo": "Moscow"
+      },
+      "lang": {
+        "equalTo": "ru"
+      }
+    }
+  },
+  "response": {
+    "status": 401,
+    "bodyFileName": "error-no-key.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8"
+    }
+  }
+}

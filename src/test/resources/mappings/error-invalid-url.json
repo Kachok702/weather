@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/v1/current_invalid.json"
+  },
+  "response": {
+    "status": 404,
+    "bodyFileName": "error-invalid-url.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8"
+    }
+  }
+}
